@@ -34,8 +34,7 @@ Every integration is isolated. If the target mod is not installed, its classes a
 15. [Building](#building)
 16. [Limitations](#limitations)
 17. [Troubleshooting](#troubleshooting)
-18. [Verification status](#verification-status)
-19. [License](#license)
+18. [License](#license)
 
 ## Version history
 
@@ -701,11 +700,6 @@ The optimization mods are not compile dependencies.
 | Recipes do not appear | Registered too late, or the target mod is not installed (the mod-loaded condition skips them) |
 | Jade server data does not show | Not registered on both sides, or registered in a different order |
 | Client class error on a server | A class from `com.bridgelib.api.client` was referenced in common code |
-
-## Verification status
-
-- 1.0.0 functionality was tested in a client by the project author.
-- 1.0.5 and 1.1.0 were written against the upstream sources of Create, Farmer's Delight, Jade, Curios, EMI, Iris and ImmediatelyFast and checked for syntax. They have not been confirmed by game testing in this document. Test them with each supported mod combination before a release.
 
 ## License
 
